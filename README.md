@@ -1,9 +1,8 @@
 <h1 align="center">Hi 👋, I'm Alessio</h1>
-<h3 align="center">BSc Graduate in Computer Science @ University of Padua</h3>
 
-- 🔎 I’m interested in **software development**, **computer networks** and **cybersecurity**
-
-- 📫 How to reach me **alessiobanzato@gmail.com**
+- 🖥️​ BSc Graduate in Computer Science @ University of Padua
+- 🎹 Piano student @ Conservatorio "C. Pollini"
+- 🔎 Linux enjoyer interested in **software development**, **computer networks** and **cybersecurity**
 
 <h3 align="left">Languages and tools</h3>
 <p align="center">
